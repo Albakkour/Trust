@@ -1,0 +1,5 @@
+{
+  "name": "Trust - Official Company Certification",
+  "description": "A high-performance React application for verifying Swedish company certifications. Features strict data separation between official registry data and internal trust assessments, dark/light mode, and AI-powered insights.",
+  "requestFramePermissions": []
+}
